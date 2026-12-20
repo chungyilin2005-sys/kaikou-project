@@ -1,0 +1,25 @@
+{
+  "name": "開口說：旅行英文每日練習",
+  "short_name": "開口說",
+  "description": "每天幾句機場、飯店、點餐會用到的英文，先自己說再聽答案、錄音跟讀。免費、免註冊，資料只存在你自己的瀏覽器。",
+  "lang": "zh-Hant-TW",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#1f2a33",
+  "background_color": "#1f2a33",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
