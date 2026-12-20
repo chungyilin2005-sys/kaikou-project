@@ -95,3 +95,7 @@
 ## 發布
 
 修改完成後，以 claude.ai 的 Artifact 重新發布同一個頁面（使用既有網址更新），不要建立新的頁面，以免使用者的書籤失效。localStorage 依頁面來源保存，換成新頁面會讓使用者進度歸零。
+
+## NoUploadWeb 共用頁尾（2026-12-20）
+
+網站現在的網址是 https://nouploadweb.com/kaikou-project/（帳號主站掛了自訂網域，舊的 github.io 網址會自動轉過來）。`</body>` 前有 `#nuw-footer` 和 `<script src="/shared/nuw.js" defer>`，會從同網域讀 `/tools.json` 畫出「你可能也會用」。這兩個檔案在 `chungyilin2005-sys.github.io` repo，讀不到時只留一行回首頁連結，不影響本工具。`<head>` 裡另有搜尋與分享用的 description、canonical、og 標記。不要刪掉這些。
