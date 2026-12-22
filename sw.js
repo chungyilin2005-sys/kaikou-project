@@ -3,7 +3,7 @@
 // - 本工具自己的檔案（FILES 清單）：先讀快取，沒有才上網。
 // - 其他請求（同網域的 /tools.json、/shared/nuw.js，以及 Google 字型、廣告等外部網址）一律不攔截、不存。
 // 改了 index.html 或圖示後，把 VERSION 加一，使用者下次開啟時會換成新快取。
-const VERSION = 'v1';
+const VERSION = 'v2';
 const PREFIX = 'kaikou-project-';
 const CACHE = PREFIX + VERSION;
 const FILES = [
